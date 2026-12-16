@@ -1,0 +1,9 @@
+{
+  "name": "farlook",
+  "version": "1.0.0",
+  "description": "Use live documentation and web sources in Codex.",
+  "author": { "name": "Farlook" },
+  "homepage": "https://farlook.dev/plugins/codex",
+  "skills": "./skills/",
+  "mcpServers": "./codex-mcp.json"
+}

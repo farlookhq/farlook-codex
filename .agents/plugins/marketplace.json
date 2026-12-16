@@ -1,0 +1,12 @@
+{
+  "name": "farlook-tools",
+  "interface": { "displayName": "Farlook" },
+  "plugins": [
+    {
+      "name": "farlook",
+      "source": { "source": "local", "path": "./farlook" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

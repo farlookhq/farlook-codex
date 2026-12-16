@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "farlook": {
+      "url": "https://farlook.dev/v1/mcp",
+      "bearer_token_env_var": "FARLOOK_API_KEY"
+    }
+  }
+}
