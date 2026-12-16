@@ -1,20 +1,12 @@
 <p align="center">
-  <a href="https://farlook.dev"><img src="https://raw.githubusercontent.com/farlookhq/farlook-codex/main/banner.png" width="100%" alt="Farlook"></a>
+  <a href="https://farlook.dev"><img src="banner.png" width="100%" alt="Farlook for Codex"></a>
 </p>
-
-<h1 align="center">Farlook for Codex</h1>
 
 <p align="center">Bring current API references and version checks into your coding session with the Farlook web skill.</p>
 
 <p align="center">
-  <img alt="Farlook: Plugin" src="https://img.shields.io/badge/Farlook-Plugin-315bff?style=flat-square&amp;labelColor=101830">
-  <img alt="Requires: Codex CLI" src="https://img.shields.io/badge/Requires-Codex%20CLI-273663?style=flat-square&amp;labelColor=101830">
-  <a href="https://farlook.dev/dashboard/keys"><img alt="Get an API key" src="https://img.shields.io/badge/Get_an_API_key-315bff?style=flat-square"></a>
+  <strong>Codex CLI</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-codex/issues">Issues</a>
 </p>
-
-<p align="center"><a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-codex/issues">Issues</a></p>
-
----
 
 ## Install
 
@@ -75,7 +67,5 @@ use `job_status` to resume. [Standard API pricing](https://farlook.dev/pricing) 
   Keep secrets out of prompts, URLs and committed configuration.
 
 </details>
-
----
 
 **More from Farlook** &nbsp; [OpenCode](https://github.com/farlookhq/farlook-opencode) · [Claude Code](https://github.com/farlookhq/farlook-claude-code) · [SDKs](https://farlook.dev/docs/sdks)
