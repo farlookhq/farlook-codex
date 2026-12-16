@@ -10,6 +10,27 @@
 
 ## Install
 
+```bash
+npx --yes github:farlookhq/farlook-codex
+```
+
+The [installer](install.cjs) registers the GitHub marketplace and installs the plugin using your Codex CLI.
+
+<details>
+<summary>Install without Node.js</summary>
+
+```bash
+codex plugin marketplace add farlookhq/farlook-codex
+codex plugin add farlook@farlook-tools
+```
+
+</details>
+
+Run `codex mcp list` and look for `farlook` with bearer authentication. Start a new Codex session in
+the same shell and ask for the [Farlook web skill](farlook/skills/web/SKILL.md).
+
+## Connect your workspace
+
 Create a [workspace key](https://farlook.dev/dashboard/keys) with `usage`, `search` and `extract` access.
 Set it in the environment that launches Codex. For a Bash session:
 
@@ -17,15 +38,6 @@ Set it in the environment that launches Codex. For a Bash session:
 read -rsp "Farlook API key: " FARLOOK_API_KEY
 export FARLOOK_API_KEY
 ```
-
-```bash
-codex plugin marketplace add farlookhq/farlook-codex
-codex plugin add farlook@farlook-tools
-codex mcp list
-```
-
-Look for `farlook` with bearer authentication. Start a new Codex session in
-the same shell and ask for the [Farlook web skill](farlook/skills/web/SKILL.md).
 
 > [!TIP]
 > Ask “How many Farlook credits do I have left?” to check your connection without spending credits.

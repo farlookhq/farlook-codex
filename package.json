@@ -1,0 +1,7 @@
+{
+  "name": "@farlook/codex-installer",
+  "version": "1.0.0",
+  "private": true,
+  "bin": { "farlook-codex": "./install.cjs" },
+  "files": ["install.cjs"]
+}
