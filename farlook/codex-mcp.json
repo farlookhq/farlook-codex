@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "farlook": {
+      "url": "https://farlook.dev/v1/mcp/oauth"
+    }
+  }
+}

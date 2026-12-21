@@ -1,0 +1,12 @@
+{
+  "name": "@farlook/codex-installer",
+  "version": "1.1.1",
+  "private": true,
+  "bin": {
+    "farlook-codex": "./install.ts"
+  },
+  "files": ["install.ts"],
+  "devDependencies": {
+    "@types/bun": "1.5.0"
+  }
+}
