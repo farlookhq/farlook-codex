@@ -39,6 +39,15 @@ Use the Farlook web skill to check whether Path.walk works on Python 3.11. Cite 
 
 Look for Python 3.12 as the first supported version in the [pathlib reference](https://docs.python.org/3/library/pathlib.html#pathlib.Path.walk).
 
+## Compare two dates
+
+```text
+Use the Farlook rewind skill to compare https://www.php.net/ on 2026-12-01 and 2026-12-24. Quote the release link and cite both captures.
+```
+
+The [Rewind skill](farlook/skills/rewind/SKILL.md) requires workspace `extract` access.
+A comparison costs two credits. Dates are cutoffs at 00:00 UTC. Check the actual capture times.
+
 ## Web tools
 
 Workspace sign-in uses `https://farlook.dev/v1/mcp/oauth` over Streamable HTTP.
@@ -49,6 +58,8 @@ Only tools allowed by the granted permissions appear.
 | :--- | :--- | :--- |
 | `search` | Find ranked sources and excerpts | `search` |
 | `extract` | Read one public page as Markdown, HTML or text | `extract` |
+| `rewind` | Read a capture, list dates or compare two archived versions | `extract` |
+| `contents` | Retrieve up to 10 archived URLs with `snapshotAsOf` | `extract` |
 | `batch_extract` | Read a list of known URLs | `extract` |
 | `map` | Discover URLs on a site | `map` |
 | `crawl` | Collect a bounded set of pages | `crawl` |

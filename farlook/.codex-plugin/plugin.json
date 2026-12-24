@@ -1,7 +1,7 @@
 {
   "name": "farlook",
-  "version": "1.1.1",
-  "description": "Use live documentation and web sources in Codex.",
+  "version": "1.2.0",
+  "description": "Read live documentation and compare archived pages with Farlook Rewind in Codex.",
   "author": { "name": "Farlook" },
   "homepage": "https://farlook.dev/plugins/codex",
   "skills": "./skills/",
