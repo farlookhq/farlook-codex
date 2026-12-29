@@ -39,6 +39,13 @@ Use the Farlook web skill to check whether Path.walk works on Python 3.11. Cite 
 
 Look for Python 3.12 as the first supported version in the [pathlib reference](https://docs.python.org/3/library/pathlib.html#pathlib.Path.walk).
 
+## Farlook Data
+
+Select the Data permission you need during workspace sign-in, such as `social`.
+Ask for the [Data skill](farlook/skills/data/SKILL.md): “List the categories I can
+use and show the inputs and price for twitter.search.” Catalog reads are free.
+Calling a method can spend credits per page. Guest mode has no Data access.
+
 ## Compare two dates
 
 ```text
